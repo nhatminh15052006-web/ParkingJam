@@ -1,0 +1,34 @@
+{
+  "levelId": 2,
+  "title": "Nhường đường",
+  "width": 4,
+  "height": 4,
+  "exitRow": 1,
+  "optimalMoves": 2,
+  "rewardCoins": 20,
+  "tutorialVehicleId": "yellow",
+  "tutorialDelta": 2,
+  "vehicles": [
+    {
+      "id": "red",
+      "displayName": "Xe đỏ",
+      "row": 1,
+      "column": 0,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "yellow",
+      "displayName": "Xe vàng",
+      "row": 0,
+      "column": 2,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    }
+  ],
+  "obstacles": []
+}

@@ -1,0 +1,24 @@
+{
+  "levelId": 1,
+  "title": "Ra cổng thôi",
+  "width": 4,
+  "height": 4,
+  "exitRow": 1,
+  "optimalMoves": 1,
+  "rewardCoins": 20,
+  "tutorialVehicleId": "red",
+  "tutorialDelta": 2,
+  "vehicles": [
+    {
+      "id": "red",
+      "displayName": "Xe đỏ",
+      "row": 1,
+      "column": 0,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    }
+  ],
+  "obstacles": []
+}

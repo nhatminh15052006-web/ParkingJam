@@ -1,0 +1,20 @@
+{
+  "levelId": 6,
+  "title": "Nhích một chút",
+  "width": 6,
+  "height": 6,
+  "exitRow": 2,
+  "optimalMoves": 5,
+  "threeStarMoves": 6,
+  "twoStarMoves": 9,
+  "rewardCoins": 30,
+  "hintUsesOnUnlock": 3,
+  "vehicles": [
+    { "id": "red", "displayName": "Xe đỏ", "row": 2, "column": 0, "length": 2, "horizontal": true, "isTarget": true, "colorHex": "#E5493A" },
+    { "id": "purple", "displayName": "Xe tím", "row": 0, "column": 2, "length": 2, "horizontal": false, "isTarget": false, "colorHex": "#8E5BB5" },
+    { "id": "green", "displayName": "Xe xanh lá dài", "row": 1, "column": 3, "length": 3, "horizontal": false, "isTarget": false, "colorHex": "#4CAF7A" },
+    { "id": "orange", "displayName": "Xe cam dài", "row": 4, "column": 2, "length": 3, "horizontal": true, "isTarget": false, "colorHex": "#F28C38" },
+    { "id": "yellow", "displayName": "Xe vàng", "row": 4, "column": 0, "length": 2, "horizontal": false, "isTarget": false, "colorHex": "#F6C445" }
+  ],
+  "obstacles": []
+}

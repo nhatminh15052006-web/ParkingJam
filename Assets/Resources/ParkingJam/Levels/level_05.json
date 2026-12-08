@@ -1,0 +1,65 @@
+{
+  "levelId": 5,
+  "title": "Trụ bất động",
+  "width": 5,
+  "height": 5,
+  "exitSide": "right",
+  "exitRow": 2,
+  "optimalMoves": 4,
+  "threeStarMoves": 5,
+  "twoStarMoves": 7,
+  "rewardCoins": 25,
+  "vehicles": [
+    {
+      "id": "red",
+      "vehicleType": "sedan",
+      "displayName": "Xe đỏ",
+      "row": 2,
+      "column": 1,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "yellow",
+      "vehicleType": "pickup",
+      "displayName": "Xe vàng",
+      "row": 0,
+      "column": 2,
+      "length": 3,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    },
+    {
+      "id": "orange",
+      "vehicleType": "coupe",
+      "displayName": "Xe cam",
+      "row": 1,
+      "column": 3,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#F28C38"
+    },
+    {
+      "id": "green",
+      "vehicleType": "compact",
+      "displayName": "Xe xanh lá",
+      "row": 1,
+      "column": 4,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#4CAF7A"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "pillar",
+      "row": 4,
+      "column": 4
+    }
+  ]
+}

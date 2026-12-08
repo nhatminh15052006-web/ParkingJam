@@ -1,0 +1,35 @@
+{
+  "levelId": 2,
+  "title": "Nhường đường",
+  "width": 4,
+  "height": 4,
+  "exitSide": "left",
+  "exitRow": 2,
+  "optimalMoves": 2,
+  "rewardCoins": 20,
+  "vehicles": [
+    {
+      "id": "red",
+      "vehicleType": "compact",
+      "displayName": "Xe đỏ",
+      "row": 2,
+      "column": 2,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "yellow",
+      "vehicleType": "coupe",
+      "displayName": "Xe vàng",
+      "row": 2,
+      "column": 1,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    }
+  ],
+  "obstacles": []
+}

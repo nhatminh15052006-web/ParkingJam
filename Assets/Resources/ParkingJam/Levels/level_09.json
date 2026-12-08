@@ -1,0 +1,92 @@
+{
+  "levelId": 9,
+  "title": "Mượn tạm làn",
+  "width": 6,
+  "height": 6,
+  "exitSide": "right",
+  "exitRow": 3,
+  "optimalMoves": 9,
+  "threeStarMoves": 11,
+  "twoStarMoves": 16,
+  "rewardCoins": 35,
+  "vehicles": [
+    {
+      "id": "red",
+      "vehicleType": "sedan",
+      "displayName": "Xe đỏ",
+      "row": 3,
+      "column": 0,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "white",
+      "vehicleType": "sedan",
+      "displayName": "Xe trắng",
+      "row": 3,
+      "column": 3,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#FFF7F0"
+    },
+    {
+      "id": "green",
+      "vehicleType": "van",
+      "displayName": "Xe xanh lá",
+      "row": 2,
+      "column": 5,
+      "length": 3,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#4CAF7A"
+    },
+    {
+      "id": "brown",
+      "vehicleType": "minibus",
+      "displayName": "Xe nâu",
+      "row": 0,
+      "column": 2,
+      "length": 3,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#9C6B43"
+    },
+    {
+      "id": "orange",
+      "vehicleType": "boxTruck",
+      "displayName": "Xe cam",
+      "row": 0,
+      "column": 3,
+      "length": 3,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#F28C38"
+    },
+    {
+      "id": "yellow",
+      "vehicleType": "compact",
+      "displayName": "Xe vàng",
+      "row": 0,
+      "column": 0,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    },
+    {
+      "id": "purple",
+      "vehicleType": "suv",
+      "displayName": "Xe tím",
+      "row": 0,
+      "column": 4,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#8E5BB5"
+    }
+  ],
+  "obstacles": []
+}

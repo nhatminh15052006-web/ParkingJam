@@ -1,0 +1,87 @@
+{
+  "levelId": 7,
+  "title": "Lùi để tiến",
+  "width": 6,
+  "height": 6,
+  "exitSide": "bottom",
+  "exitRow": 3,
+  "optimalMoves": 6,
+  "threeStarMoves": 8,
+  "twoStarMoves": 11,
+  "rewardCoins": 30,
+  "vehicles": [
+    {
+      "id": "red",
+      "vehicleType": "sedan",
+      "displayName": "Xe đỏ",
+      "row": 1,
+      "column": 3,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "yellow",
+      "vehicleType": "compact",
+      "displayName": "Xe vàng",
+      "row": 2,
+      "column": 4,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    },
+    {
+      "id": "brown",
+      "vehicleType": "schoolbus",
+      "displayName": "Xe nâu",
+      "row": 3,
+      "column": 5,
+      "length": 3,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#9C6B43"
+    },
+    {
+      "id": "orange",
+      "vehicleType": "coupe",
+      "displayName": "Xe cam",
+      "row": 4,
+      "column": 3,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#F28C38"
+    },
+    {
+      "id": "green",
+      "vehicleType": "hatchback",
+      "displayName": "Xe xanh lá",
+      "row": 5,
+      "column": 3,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#4CAF7A"
+    },
+    {
+      "id": "purple",
+      "vehicleType": "suv",
+      "displayName": "Xe tím",
+      "row": 3,
+      "column": 0,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#8E5BB5"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "pillar",
+      "row": 5,
+      "column": 2
+    }
+  ]
+}

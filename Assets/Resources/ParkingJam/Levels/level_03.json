@@ -1,0 +1,60 @@
+{
+  "levelId": 3,
+  "title": "Chuỗi chặn",
+  "width": 5,
+  "height": 5,
+  "exitSide": "top",
+  "exitRow": 2,
+  "optimalMoves": 3,
+  "rewardCoins": 20,
+  "hintUsesOnUnlock": 1,
+  "tutorialVehicleId": "green",
+  "tutorialDelta": -2,
+  "vehicles": [
+    {
+      "id": "red",
+      "vehicleType": "compact",
+      "displayName": "Xe đỏ",
+      "row": 3,
+      "column": 2,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "yellow",
+      "vehicleType": "suv",
+      "displayName": "Xe vàng",
+      "row": 2,
+      "column": 1,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    },
+    {
+      "id": "green",
+      "vehicleType": "roadster",
+      "displayName": "Xe xanh lá",
+      "row": 2,
+      "column": 0,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#4CAF7A"
+    },
+    {
+      "id": "orange",
+      "vehicleType": "compact",
+      "displayName": "Xe cam",
+      "row": 2,
+      "column": 3,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#F28C38"
+    }
+  ],
+  "obstacles": []
+}

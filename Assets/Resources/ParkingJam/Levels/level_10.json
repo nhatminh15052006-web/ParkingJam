@@ -1,0 +1,99 @@
+{
+  "levelId": 10,
+  "title": "Giờ cao điểm",
+  "width": 6,
+  "height": 6,
+  "exitSide": "bottom",
+  "exitRow": 2,
+  "optimalMoves": 12,
+  "threeStarMoves": 15,
+  "twoStarMoves": 21,
+  "rewardCoins": 60,
+  "rewardHints": 1,
+  "vehicles": [
+    {
+      "id": "red",
+      "vehicleType": "sedan",
+      "displayName": "Xe đỏ",
+      "row": 2,
+      "column": 2,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": true,
+      "colorHex": "#E5493A"
+    },
+    {
+      "id": "white",
+      "vehicleType": "icecreamvan",
+      "displayName": "Xe trắng",
+      "row": 4,
+      "column": 1,
+      "length": 3,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#FFF7F0"
+    },
+    {
+      "id": "orange",
+      "vehicleType": "mailtruck",
+      "displayName": "Xe cam",
+      "row": 5,
+      "column": 1,
+      "length": 3,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#F28C38"
+    },
+    {
+      "id": "yellow",
+      "vehicleType": "roadster",
+      "displayName": "Xe vàng",
+      "row": 1,
+      "column": 3,
+      "length": 2,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#F6C445"
+    },
+    {
+      "id": "brown",
+      "vehicleType": "sedan",
+      "displayName": "Xe nâu",
+      "row": 3,
+      "column": 3,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#9C6B43"
+    },
+    {
+      "id": "green",
+      "vehicleType": "suv",
+      "displayName": "Xe xanh lá",
+      "row": 1,
+      "column": 4,
+      "length": 2,
+      "horizontal": true,
+      "isTarget": false,
+      "colorHex": "#4CAF7A"
+    },
+    {
+      "id": "purple",
+      "vehicleType": "schoolbus",
+      "displayName": "Xe tím",
+      "row": 2,
+      "column": 5,
+      "length": 3,
+      "horizontal": false,
+      "isTarget": false,
+      "colorHex": "#8E5BB5"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "pillar",
+      "row": 3,
+      "column": 0
+    }
+  ]
+}
